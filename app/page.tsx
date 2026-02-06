@@ -184,56 +184,60 @@ export default function Home() {
           </Card>
 
           {/* Technical Limitations */}
-          <Card className="mb-6 border-red-200 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-red-50 to-red-100">
-              <CardTitle className="flex items-center gap-2 text-red-900">
-                <FaTimesCircle className="text-red-600" />
-                Technical Limitations
-              </CardTitle>
-              <CardDescription className="text-red-700">
-                Key challenges and blockers to consider
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="pt-6">
-              <ul className="space-y-3">
-                {validationResult.technicalLimitations.map((limitation, index) => (
-                  <li key={index} className="flex gap-3">
-                    <span className="text-red-500 mt-1 flex-shrink-0">•</span>
-                    <span className="text-gray-700">{limitation}</span>
-                  </li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
+          {validationResult.technicalLimitations && validationResult.technicalLimitations.length > 0 && (
+            <Card className="mb-6 border-red-200 shadow-lg">
+              <CardHeader className="bg-gradient-to-r from-red-50 to-red-100">
+                <CardTitle className="flex items-center gap-2 text-red-900">
+                  <FaTimesCircle className="text-red-600" />
+                  Technical Limitations
+                </CardTitle>
+                <CardDescription className="text-red-700">
+                  Key challenges and blockers to consider
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="pt-6">
+                <ul className="space-y-3">
+                  {validationResult.technicalLimitations.map((limitation, index) => (
+                    <li key={index} className="flex gap-3">
+                      <span className="text-red-500 mt-1 flex-shrink-0">•</span>
+                      <span className="text-gray-700">{limitation}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          )}
 
           {/* Validation Plan */}
-          <Card className="mb-6 border-indigo-200 shadow-lg">
-            <CardHeader className="bg-gradient-to-r from-indigo-50 to-indigo-100">
-              <CardTitle className="flex items-center gap-2 text-indigo-900">
-                <FaCheckCircle className="text-indigo-600" />
-                Validation Plan
-              </CardTitle>
-              <CardDescription className="text-indigo-700">
-                Structured steps to validate your startup idea
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="pt-6">
-              <ol className="space-y-4">
-                {validationResult.validationPlan.map((step) => (
-                  <li key={step.step} className="flex gap-4">
-                    <div className="flex-shrink-0">
-                      <div className="w-8 h-8 bg-indigo-600 text-white rounded-full flex items-center justify-center font-bold">
-                        {step.step}
+          {validationResult.validationPlan && validationResult.validationPlan.length > 0 && (
+            <Card className="mb-6 border-indigo-200 shadow-lg">
+              <CardHeader className="bg-gradient-to-r from-indigo-50 to-indigo-100">
+                <CardTitle className="flex items-center gap-2 text-indigo-900">
+                  <FaCheckCircle className="text-indigo-600" />
+                  Validation Plan
+                </CardTitle>
+                <CardDescription className="text-indigo-700">
+                  Structured steps to validate your startup idea
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="pt-6">
+                <ol className="space-y-4">
+                  {validationResult.validationPlan.map((step) => (
+                    <li key={step.step} className="flex gap-4">
+                      <div className="flex-shrink-0">
+                        <div className="w-8 h-8 bg-indigo-600 text-white rounded-full flex items-center justify-center font-bold">
+                          {step.step}
+                        </div>
                       </div>
-                    </div>
-                    <div className="flex-1 pt-1">
-                      <p className="text-gray-700 leading-relaxed">{step.action}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </CardContent>
-          </Card>
+                      <div className="flex-1 pt-1">
+                        <p className="text-gray-700 leading-relaxed">{step.action}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </CardContent>
+            </Card>
+          )}
 
           {/* Resources Section */}
           <Card className="border-indigo-200 shadow-lg">
@@ -248,7 +252,7 @@ export default function Home() {
             </CardHeader>
             <CardContent className="pt-6 space-y-6">
               {/* Academic Papers */}
-              {validationResult.resources.papers.length > 0 && (
+              {validationResult.resources?.papers && validationResult.resources.papers.length > 0 && (
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
                     <FaBook className="text-indigo-600" />
@@ -279,7 +283,7 @@ export default function Home() {
               )}
 
               {/* GitHub Repositories */}
-              {validationResult.resources.repos.length > 0 && (
+              {validationResult.resources?.repos && validationResult.resources.repos.length > 0 && (
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
                     <FaGithub className="text-indigo-600" />
@@ -315,7 +319,7 @@ export default function Home() {
               )}
 
               {/* Existing Products */}
-              {validationResult.resources.products.length > 0 && (
+              {validationResult.resources?.products && validationResult.resources.products.length > 0 && (
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
                     <FaBox className="text-indigo-600" />
@@ -345,7 +349,7 @@ export default function Home() {
               )}
 
               {/* Technical Documentation */}
-              {validationResult.resources.docs.length > 0 && (
+              {validationResult.resources?.docs && validationResult.resources.docs.length > 0 && (
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center gap-2">
                     <FaFileAlt className="text-indigo-600" />
