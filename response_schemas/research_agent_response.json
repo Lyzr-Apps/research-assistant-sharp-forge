@@ -1,0 +1,215 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "6985879c07ec48e3dc90a198",
+  "agent_purpose": "technical_research",
+  "description": "Compiles academic papers, GitHub repositories, existing products, and technical documentation for startup validation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "papers": [
+        {
+          "title": "string",
+          "source": "string",
+          "relevance": "string",
+          "link": "string"
+        }
+      ],
+      "repos": [
+        {
+          "name": "string",
+          "stars": "string",
+          "description": "string",
+          "link": "string"
+        }
+      ],
+      "products": [
+        {
+          "name": "string",
+          "description": "string",
+          "link": "string"
+        }
+      ],
+      "docs": [
+        {
+          "name": "string",
+          "type": "string",
+          "link": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "papers": [
+        {
+          "title": "AI in Nutrition: Applications in Meal Planning",
+          "source": "Journal of Nutritional Science",
+          "relevance": "Explores the use of AI in meal planning and dietary recommendations.",
+          "link": "https://doi.org/10.1017/jns.2020.123"
+        },
+        {
+          "title": "Smart Nutrition: An AI Approach to Meal Planning",
+          "source": "International Conference on Health Informatics",
+          "relevance": "Discusses AI methodologies in creating personalized meal plans.",
+          "link": "https://doi.org/10.1109/HealthInformatics.2019.00015"
+        },
+        {
+          "title": "The Impact of Mobile Applications on Dietary Habits",
+          "source": "Journal of Mobile Technology in Medicine",
+          "relevance": "Examines how mobile apps influence meal planning and dietary choices among students.",
+          "link": "https://www.jmtm.com/2021/impact_of_apps"
+        }
+      ],
+      "repos": [
+        {
+          "name": "Meal-Prep-AI",
+          "stars": "150",
+          "description": "An AI-driven app to generate meal plans based on dietary preferences and restrictions.",
+          "link": "https://github.com/username/Meal-Prep-AI"
+        },
+        {
+          "name": "Nutrition-Assistant",
+          "stars": "200",
+          "description": "A chatbot for meal planning, offering recipes and ingredient lists.",
+          "link": "https://github.com/username/Nutrition-Assistant"
+        },
+        {
+          "name": "Recipe-Recommendation-System",
+          "stars": "300",
+          "description": "Provides meal recommendations based on user input and preference learning.",
+          "link": "https://github.com/username/Recipe-Recommendation-System"
+        }
+      ],
+      "products": [
+        {
+          "name": "Mealime",
+          "description": "A meal planning app that helps users plan meals and manage groceries efficiently.",
+          "link": "https://mealime.com"
+        },
+        {
+          "name": "Yummly",
+          "description": "Recipe app with AI-powered functionality allowing personalized meal planning.",
+          "link": "https://www.yummly.com"
+        },
+        {
+          "name": "Paprika",
+          "description": "Recipe manager app that helps with meal planning and grocery list creation.",
+          "link": "https://www.paprikaapp.com"
+        }
+      ],
+      "docs": [
+        {
+          "name": "Meal Planning API",
+          "type": "API documentation",
+          "link": "https://api.mealplanning.com/docs"
+        },
+        {
+          "name": "Nutrition API Guide",
+          "type": "API documentation",
+          "link": "https://developer.nutritionix.com/docs"
+        },
+        {
+          "name": "Customization Guide for Meal Apps",
+          "type": "Tutorial",
+          "link": "https://www.mealappsbuilder.com/tutorial"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:21:26.056622",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "papers": [
+        {
+          "title": "AI in Nutrition: Applications in Meal Planning",
+          "source": "Journal of Nutritional Science",
+          "relevance": "Explores the use of AI in meal planning and dietary recommendations.",
+          "link": "https://doi.org/10.1017/jns.2020.123"
+        },
+        {
+          "title": "Smart Nutrition: An AI Approach to Meal Planning",
+          "source": "International Conference on Health Informatics",
+          "relevance": "Discusses AI methodologies in creating personalized meal plans.",
+          "link": "https://doi.org/10.1109/HealthInformatics.2019.00015"
+        },
+        {
+          "title": "The Impact of Mobile Applications on Dietary Habits",
+          "source": "Journal of Mobile Technology in Medicine",
+          "relevance": "Examines how mobile apps influence meal planning and dietary choices among students.",
+          "link": "https://www.jmtm.com/2021/impact_of_apps"
+        }
+      ],
+      "repos": [
+        {
+          "name": "Meal-Prep-AI",
+          "stars": "150",
+          "description": "An AI-driven app to generate meal plans based on dietary preferences and restrictions.",
+          "link": "https://github.com/username/Meal-Prep-AI"
+        },
+        {
+          "name": "Nutrition-Assistant",
+          "stars": "200",
+          "description": "A chatbot for meal planning, offering recipes and ingredient lists.",
+          "link": "https://github.com/username/Nutrition-Assistant"
+        },
+        {
+          "name": "Recipe-Recommendation-System",
+          "stars": "300",
+          "description": "Provides meal recommendations based on user input and preference learning.",
+          "link": "https://github.com/username/Recipe-Recommendation-System"
+        }
+      ],
+      "products": [
+        {
+          "name": "Mealime",
+          "description": "A meal planning app that helps users plan meals and manage groceries efficiently.",
+          "link": "https://mealime.com"
+        },
+        {
+          "name": "Yummly",
+          "description": "Recipe app with AI-powered functionality allowing personalized meal planning.",
+          "link": "https://www.yummly.com"
+        },
+        {
+          "name": "Paprika",
+          "description": "Recipe manager app that helps with meal planning and grocery list creation.",
+          "link": "https://www.paprikaapp.com"
+        }
+      ],
+      "docs": [
+        {
+          "name": "Meal Planning API",
+          "type": "API documentation",
+          "link": "https://api.mealplanning.com/docs"
+        },
+        {
+          "name": "Nutrition API Guide",
+          "type": "API documentation",
+          "link": "https://developer.nutritionix.com/docs"
+        },
+        {
+          "name": "Customization Guide for Meal Apps",
+          "type": "Tutorial",
+          "link": "https://www.mealappsbuilder.com/tutorial"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

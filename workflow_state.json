@@ -1,0 +1,43 @@
+{
+  "workflow_name": "Research Validation Assistant",
+  "pattern": "Manager-Subagent",
+  "created_at": "2026-02-06",
+  "agents": {
+    "manager": {
+      "agent_id": "698587c92237a2c55706b01c",
+      "name": "Validation Coordinator",
+      "role": "Manager",
+      "description": "Orchestrates the research and analysis workflow, routes the startup idea to sub-agents, and aggregates final validation output combining research findings with feasibility assessment",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6985879c07ec48e3dc90a198",
+        "name": "Research Agent",
+        "role": "Sub-Agent",
+        "description": "Searches web for relevant academic papers, GitHub repositories, existing products, technical documentation, and market solutions related to the startup idea",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "agent_id": "698587af49f279d47448a5d7",
+        "name": "Feasibility Analyst Agent",
+        "role": "Sub-Agent",
+        "description": "Analyzes research findings to assess technical feasibility, identify key limitations and blockers, and generate a structured validation plan with actionable next steps",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 1
+      }
+    ]
+  },
+  "workflow_structure": {
+    "trigger": "Validate Idea button on Main Screen",
+    "flow": "User Input → Validation Coordinator (Manager) → Research Agent + Feasibility Analyst Agent → Manager Aggregates → Validation Results Output"
+  }
+}

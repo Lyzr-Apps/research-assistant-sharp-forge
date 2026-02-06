@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Startup Idea",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "validation_coordinator",
+      "type": "Agent",
+      "label": "Validation Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "698587c92237a2c55706b01c"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985879c07ec48e3dc90a198"
+    },
+    {
+      "id": "feasibility_analyst",
+      "type": "Agent",
+      "label": "Feasibility Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698587af49f279d47448a5d7"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Validation Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "validation_coordinator"
+    },
+    {
+      "source": "validation_coordinator",
+      "target": "research_agent"
+    },
+    {
+      "source": "validation_coordinator",
+      "target": "feasibility_analyst"
+    },
+    {
+      "source": "research_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "feasibility_analyst",
+      "target": "output_node"
+    },
+    {
+      "source": "validation_coordinator",
+      "target": "output_node"
+    }
+  ]
+}
